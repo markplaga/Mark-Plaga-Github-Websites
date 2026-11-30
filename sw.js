@@ -25,8 +25,8 @@
 // - localStorage / IndexedDB are never touched: the hub saves
 //   nothing (see index.html — there is no persist/save function and
 //   no stored state to protect).
-const RELEASE = '1.1.0-20261129-1';
-const DISPLAY_VERSION = '1.1.0';
+const RELEASE = '1.1.1-20261129-1';
+const DISPLAY_VERSION = '1.1.1';
 const NAMESPACE = 'pwa::markplaga/Mark-Plaga-Github-Websites::';
 const CACHE = NAMESPACE + RELEASE;
 const SHELL = [
