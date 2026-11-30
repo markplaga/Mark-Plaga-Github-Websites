@@ -112,6 +112,7 @@
 <footer class="appfoot">
   <span>The Workshop <b>v<span id="appVersion"></span></b></span>
   <span id="updateStatus"></span>
+  <button id="shareLink">Share this page</button>
   <button id="checkUpdates" hidden>Check for updates</button>
 </footer>
 </div>
@@ -287,8 +288,8 @@ $("q").addEventListener("input",e=>{
 </script>
 <script>
 // PWA-UPDATE-SYSTEM v2: auto-update, version banner, Check for updates. Do not remove this line.
-const APP_RELEASE='1.1.1-20261129-1';
-const APP_VERSION='1.1.1';
+const APP_RELEASE='1.2.0-20261129-1';
+const APP_VERSION='1.2.0';
 (function(){
   var LATER_KEY = 'mark-plaga-github-websites-update-later-v2';
   var BC_NAME = 'mark-plaga-github-websites-update-v2';
@@ -516,6 +517,21 @@ const APP_VERSION='1.1.1';
   setInterval(function(){
     if (document.visibilityState === 'visible') { last = Date.now(); check(false); }
   }, 60 * 60e3);
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('shareLink'); if(!b) return;
+  var URL_='https://markplaga.github.io/Mark-Plaga-Github-Websites/';
+  b.addEventListener('click',async function(){
+    var label=b.textContent;
+    try{
+      if(navigator.share){ await navigator.share({title:"Mark's Awesome Stuff",text:'The Workshop — Mark the Artist',url:URL_}); return; }
+    }catch(e){ if(e&&e.name==='AbortError') return; }
+    try{ await navigator.clipboard.writeText(URL_); b.textContent='Link copied ✓'; }
+    catch(e){ window.prompt('Copy this link:',URL_); }
+    setTimeout(function(){ b.textContent=label; },2000);
+  });
 })();
 </script>
 </body>
