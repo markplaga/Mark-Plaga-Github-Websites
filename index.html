@@ -120,40 +120,22 @@
 const P = "🔒";
 const hfGroups = [
   {id:"ai", title:"AI & Image Generation", emoji:"✨", color:"#8b5cf6", items:[
-    ["Spicy-krea2",{likes:9}],["Spicy-krea2-mcp",{likes:1}],["lipread-live-camera-lip-reader-local",{label:"LipRead: Live Camera Lip Reader"}],
-    ["storyforge"]
-    ]},
+    ["Spicy-krea2",{likes:9}],["Spicy-krea2-mcp",{likes:1}],["lipread-live-camera-lip-reader-local",{label:"LipRead: Live Camera Lip Reader"}]]},
   {id:"maker", title:"Maker & Design", emoji:"🪚", color:"#b7791f", items:[
     ["boxsmith-relay",{label:"Boxsmith Relay"}],
-    ["rubik-s-cube-mosaic-maker",{label:"Rubik's Cube Mosaic Maker"}],["TileVisualizer",{label:"Tile Visualizer"}],
-    ["Premier-Mesh"],["curve-generator-2"],["mandala-maker-ver-01"],["mandala-maker-ver-02"],
-    ["mandala-maker-2-v0-71"],["mandala-maker-0-81"],["mandala-maker-0-91"]]},
-  {id:"toys", title:"Visual Toys", emoji:"🌈", color:"#d6457f", items:[
-    ["pixelglow-gridcraft-litebright-simulation",{label:"PixelGlow Gridcraft Lite-Brite"}],
-    ["codecanvas-wizardry"],["text-wave"],["text-visualiser"],["wiggle"],["trippy-particle-accelerator"]]},
-  {id:"movies", title:"Movie Computer Screens", emoji:"🎬", color:"#2f7f6f", items:[
-    ["hal-9000-online",{label:"HAL 9000 Online"}],["matrix-code-rain",{label:"Matrix Code Rain"}],
-    ["the-war-games-missile-command-interface-in-wargames-1983",{label:"WarGames Missile Command (1983)"}],
-    ["the-death-star-plans-hologram-in-star-wars-1977",{label:"Death Star Plans Hologram (1977)"}],
-    ["jurassic-park-3d-file-system",{label:"Jurassic Park 3D File System"}],
-    ["the-you-are-experiencing-a-car-accident-screen-in-fight-club-1999",{label:"Fight Club Car Accident Screen (1999)"}],
-    ["t-8000-visual-processor",{label:"T-8000 Visual Processor"}],
-    ["westworld-host-interface-delores",{label:"Westworld Host Interface"}],["medical-tricorder"]]},
+    ["rubik-s-cube-mosaic-maker",{label:"Rubik's Cube Mosaic Maker"}],["curve-generator-2"]]},
   {id:"games", title:"Games", emoji:"♟️", color:"#3b6fd4", items:[
-    ["rummy-scorekeeper"],["chess-openings"],["checkers"],["checkers-humans-ai-or-both",{label:"Checkers: Humans, AI, or Both"}],
-    ["unbeatable-tic-tac-toe"],["tic-tac-toe-titanium-tornado"],["friend-or-faux"],["friend-or-faux-2"]]},
+    ["rummy-scorekeeper"],["unbeatable-tic-tac-toe"],["tic-tac-toe-titanium-tornado"],["friend-or-faux"],["friend-or-faux-2"]]},
   {id:"utils", title:"Utilities", emoji:"🧰", color:"#4b7d2a", items:[
     ["word-pairs",{priv:1}],["text-line-parser"],["parser-2"],["clipboard-parser"],["json-validator",{label:"JSON Validator"}],
-    ["css-gradient-generator",{label:"CSS Gradient Generator"}],["css-shadow-box-maker",{label:"CSS Shadow Box Maker"}],
-    ["svg-creator",{label:"SVG Creator"}],["qr-code-generator",{label:"QR Code Generator"}],["elegant-markdown-editor"],
+    ["qr-code-generator",{label:"QR Code Generator"}],["elegant-markdown-editor"],
     ["pomodoro-timer-keeps-you-focused-and-sharp",{label:"Pomodoro Timer"}],["calorie-converter"]]},
-  {id:"tests", title:"Tests & Leftovers", emoji:"🧪", color:"#7a6f62", items:[
-    ["mark-s-hugging-face-links",{label:"Mark's Hugging Face Links"}],
-    ["deepsite-test",{label:"DeepSite Test"}],["test1"],["test2"],["test21"],["test123"],["3"],["31"]]},
+  {id:"tests", title:"This Page", emoji:"🔗", color:"#7a6f62", items:[
+    ["mark-s-hugging-face-links",{label:"Mark's Hugging Face Links"}]]},
   {id:"data", title:"Datasets", emoji:"🗂️", color:"#1f1b16", dataset:true, items:[
     ["word-pairs-projects",{priv:1}]]}
 ];
-const HF_EMOJI={"Spicy-krea2":"🏆","3":"😻","31":"👁","TileVisualizer":"📊","word-pairs":"🔁","Premier-Mesh":"🕸️","Spicy-krea2-mcp":"🌶️","lipread-live-camera-lip-reader-local":"🧩","boxsmith-relay":"📦"};
+const HF_EMOJI={"Spicy-krea2":"🏆","word-pairs":"🔁","Spicy-krea2-mcp":"🌶️","lipread-live-camera-lip-reader-local":"🧩","boxsmith-relay":"📦"};
 const ghGroups = [
   {id:"gh-art", title:"Art & Image Tools", emoji:"🎨", color:"#d6457f", items:[
     ["ElasticLoop", "Elastic Loop", "Turns a portrait, image, video or live camera into one continuous line drawing.", "https://markplaga.github.io/ElasticLoop/icons/apple-touch-icon.png"],
@@ -162,7 +144,7 @@ const ghGroups = [
     ["Flipbook-Maker", "Flipbook Maker", "Turns GIFs and videos into printable, numbered flipbook pages.", "https://markplaga.github.io/Flipbook-Maker/icons/icon-180.png"],
     ["imagepairs", "Pair Oscillator", "Each pair of images flips back and forth so the differences jump out.", "https://markplaga.github.io/imagepairs/icons/apple-touch-icon.png"],
     ["twin-pane-stereoscope", "Twin Pane Stereoscope", "Side-by-side stereo pairs with linked zoom and pan, zip loading and TV casting.", "https://markplaga.github.io/twin-pane-stereoscope/icons/apple-touch-icon.png"],
-    ["swipe-viewer", "Handswipe Viewer", "Opens zip files and flips through pictures with hand gestures.", ""],
+    ["swipe-viewer", "Handswipe Viewer", "Opens zip files and flips through pictures with hand gestures.", "https://markplaga.github.io/swipe-viewer/icons/apple-touch-icon.png"],
     ["Gestures", "Gesture Slideshow", "Zip slideshow viewer driven by one-hand gesture sets.", "https://markplaga.github.io/Gestures/icons/apple-touch-icon.png"],
     ["video-loop-player", "Ping-Pong Loop", "Plays a video forward then backward forever with a seamless turnaround.", "https://markplaga.github.io/video-loop-player/icons/apple-touch-icon.png"],
     ["air-guitar", "Air Strings", "Spatial plucked-string synthesizer — pluck glowing strings in the air with your hands.", "https://markplaga.github.io/air-guitar/icons/apple-touch-icon.png"],
@@ -170,6 +152,8 @@ const ghGroups = [
     ["MotionLab", "Motion Lab", "Two-phone camera skeleton tracking.", ""]]},
   {id:"gh-maker", title:"Maker & CNC", emoji:"🪚", color:"#b7791f", items:[
     ["Boxsmith", "Boxsmith", "Laser-cut box generator.", "https://markplaga.github.io/Boxsmith/icons/apple-touch-icon.png"],
+    ["markplaga-boxsmith-type", "Boxsmith Shared Styles", "Shared box styles for Boxsmith — install community styles or submit your own.", ""],
+    ["Lasersmith", "Lasersmith", "Parametric laser-cut designs from library templates, exported for LightBurn.", ""],
     ["Polysmith", "Polysmith", "Platonic solids for the laser.", "https://markplaga.github.io/Polysmith/icons/icon-180.png"],
     ["Patternsmith", "Patternsmith", "Laser pattern maker.", ""],
     ["CNC-visualization", "V-Bit Headstone Simulator", "Design headstone lettering, generate a V-carve toolpath, preview it in 3D.", "https://markplaga.github.io/CNC-visualization/icons/apple-touch-icon.png"],
@@ -185,6 +169,7 @@ const ghGroups = [
   {id:"gh-utils", title:"Utilities", emoji:"🧰", color:"#4b7d2a", items:[
     ["onedrive-text", "OneDrive Text", "Open and edit plain-text OneDrive files from iPhone or iPad.", "https://markplaga.github.io/onedrive-text/apple-touch-icon.png"],
     ["parse-text-to-clipboard", "Mark's Awesome Parsing Tool", "Splits copied text into sections and copies them one at a time.", "https://markplaga.github.io/parse-text-to-clipboard/icons/apple-touch-icon.png"],
+    ["Morse_code_flash_detector", "Morse Flash Reader", "Uses your phone camera to catch a flashing light and decode the Morse code.", ""],
     ["IGAAKSEyeArmor", "IGAAKS — Eye Armor", "Handcrafted brass and steel eyewear.", ""]]}
 ];
 const nlGroups = [
@@ -196,12 +181,13 @@ const nlGroups = [
     ["halftone-generator", "Halftone Image Processor", "", "https://halftone-generator.netlify.app/favicon.ico"],
     ["halftone-generator1", "Halftone Image Processor (second copy)", "", "https://halftone-generator1.netlify.app/favicon.ico"]]},
   {id:"nl-maker", title:"Maker", emoji:"🪚", color:"#b7791f", items:[
-    ["lasersmith", "Lasersmith", "", "https://lasersmith.netlify.app/icons/apple-touch-icon.png"],
+    ["lasersmith", "Lasersmith", "Parametric laser-cut designs, exported for LightBurn.", "https://lasersmith.netlify.app/icons/apple-touch-icon.png"],
+    ["thegreenbackmachine", "The Greenback Machine", "Game-style workshop for planning camp shirt designs, quests, orders and spending.", "https://thegreenbackmachine.netlify.app/assets/g-180.png"],
     ["boxsmith-tower-story", "The Morning a 3D Torus Became a Tower", "A Boxsmith story.", "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23f6efe4'/%3E%3Crect x='2' y='2' width='12' height='12' rx='1' fill='%23e9cf9f' stroke='%236b4226' stroke-width='1.2'/%3E%3Crect x='4.4' y='4.4' width='7.2' height='7.2' fill='%23ef4444' opacity='.9'/%3E%3Crect x='4.4' y='4.4' width='7.2' height='7.2' fill='%233b82f6' opacity='.45'/%3E%3C/svg%3E"],
     ["boxsmith-ai-experiment", "From Words to Wood", "An AI and a laser-cut rainbow sculpture.", "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' rx='2' fill='%23e9cf9f'/%3E%3Crect x='2' y='2' width='6' height='6' fill='%23ef4444'/%3E%3Crect x='3.5' y='3.5' width='3' height='3' fill='%233b82f6'/%3E%3C/svg%3E"]]},
   {id:"nl-games", title:"Games", emoji:"♟️", color:"#3b6fd4", items:[
     ["markplaga-battleship-online", "Battleship: Deep Command", "", "https://markplaga-battleship-online.netlify.app/icons/apple-touch-icon.png"],
-    ["rubiks-cube-academy", "CUBED", "Learn to solve the Rubik's Cube.", "https://rubiks-cube-academy.netlify.app/favicon.ico"],
+    ["rubiks-cube-academy", "CUBED", "Learn to solve the Rubik's Cube.", "https://rubiks-cube-academy.netlify.app/icons/apple-touch-icon.png"],
     ["face-tic-tac-toe", "Face-Tac-Toe", "", "https://face-tic-tac-toe.netlify.app/favicon.svg"],
     ["markplaga-3d-tic-tac-toe", "3D Tic-Tac-Toe", "", "https://markplaga-3d-tic-tac-toe.netlify.app/favicon.ico"],
     ["connect-four-with-themes", "Connect Four — Ten Themes", "", ""],
@@ -299,8 +285,8 @@ $("q").addEventListener("input",e=>{
 </script>
 <script>
 // PWA-UPDATE-SYSTEM v2: auto-update, version banner, Check for updates. Do not remove this line.
-const APP_RELEASE='1.0.0-20261126-1';
-const APP_VERSION='1.0.0';
+const APP_RELEASE='1.1.0-20261129-1';
+const APP_VERSION='1.1.0';
 (function(){
   var LATER_KEY = 'mark-plaga-github-websites-update-later-v2';
   var BC_NAME = 'mark-plaga-github-websites-update-v2';
