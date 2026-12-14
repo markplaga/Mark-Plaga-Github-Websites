@@ -148,7 +148,14 @@ const ghGroups = [
     ["video-loop-player", "Ping-Pong Loop", "Plays a video forward then backward forever with a seamless turnaround.", "https://markplaga.github.io/video-loop-player/icons/apple-touch-icon.png"],
     ["air-guitar", "Air Strings", "Spatial plucked-string synthesizer — pluck glowing strings in the air with your hands.", "https://markplaga.github.io/air-guitar/icons/apple-touch-icon.png"],
     ["sock-puppet-theater", "Sock Puppet Theater", "3D sock puppets perform on a virtual stage, driven by your hand movements.", "https://markplaga.github.io/sock-puppet-theater/icons/apple-touch-icon.png"],
-    ["MotionLab", "Motion Lab", "Two-phone camera skeleton tracking.", ""]]},
+    ["MotionLab", "Motion Lab", "Two-phone camera skeleton tracking.", ""],
+    ["Animation-Studio", "Animation Studio", "Cuts a character picture into jointed pieces, rigs the pivots and animates the puppet on a stage.", ""],
+    ["Cutout-Animation-Studio", "Cutout Animation Studio", "Turns a picture or a sentence into a jointed 2D cut-out puppet and animates it.", ""],
+    ["CutoutAnimatot", "Cutout Studio · Performance", "Perform rigged cut-out characters live, script their moves, record takes and export video.", ""],
+    ["Rubens-Tube", "Rubens Tube", "A flame tube that dances to music with real standing-wave physics, built for the TV, with a hand-tracking theremin.", ""],
+    ["TouchSoundVisualization", "Touch the Liquid", "Glowing lines that ripple and swirl like liquid when you touch them, with generative music.", ""],
+    ["Sock-Puppet-Stage", "Sock Puppet Stage", "Hand-tracked knitted sock puppets on a little stage; friends join the show from their phones.", "https://markplaga.github.io/Sock-Puppet-Stage/apple-touch-icon.png"],
+    ["knob-sketcher", "3D Knob Sketcher", "A 3D two-knob drawing toy: 20 scenes, image tracing in one line, shake to erase, phone remote.", "https://markplaga.github.io/knob-sketcher/apple-touch-icon.png"]]},
   {id:"gh-maker", title:"Maker & CNC", emoji:"🪚", color:"#b7791f", items:[
     ["Boxsmith", "Boxsmith", "Laser-cut box generator.", "https://markplaga.github.io/Boxsmith/icons/apple-touch-icon.png"],
     ["markplaga-boxsmith-type", "Boxsmith Shared Styles", "Shared box styles for Boxsmith — install community styles or submit your own.", ""],
@@ -164,12 +171,17 @@ const ghGroups = [
     ["Markplaga-battleship", "Battleship: Deep Command", "An online game of Battleship.", "https://markplaga.github.io/Markplaga-battleship/icons/apple-touch-icon.png"],
     ["face-tic-tac-toe", "Face-Tac-Toe Online", "Tic-tac-toe, online, with faces.", "https://markplaga.github.io/face-tic-tac-toe/icons/apple-touch-icon.png"],
     ["rubiks-cube-tutorial", "CUBED", "An interactive 3D Rubik's Cube solving tutorial.", "https://markplaga.github.io/rubiks-cube-tutorial/icons/apple-touch-icon.png"],
-    ["Rubiks-cube-gpt", "CUBED (25 Environments)", "The CUBED tutorial with 25 visual environments.", "https://markplaga.github.io/Rubiks-cube-gpt/icons/apple-touch-icon.png"]]},
+    ["Rubiks-cube-gpt", "CUBED (25 Environments)", "The CUBED tutorial with 25 visual environments.", "https://markplaga.github.io/Rubiks-cube-gpt/icons/apple-touch-icon.png"],
+    ["vertbird", "Orbit Copter", "Fly a 1970s-style tethered toy helicopter round its base and hook the cargo onto the pad, with a phone remote.", "https://markplaga.github.io/vertbird/apple-touch-icon.png"],
+    ["piston-bout", "Piston Bout", "Hand-tracked tin robot boxing, Rivet against Gauge, with remote opponents.", "https://markplaga.github.io/piston-bout/apple-touch-icon.png"]]},
   {id:"gh-utils", title:"Utilities", emoji:"🧰", color:"#4b7d2a", items:[
     ["onedrive-text", "OneDrive Text", "Open and edit plain-text OneDrive files from iPhone or iPad.", "https://markplaga.github.io/onedrive-text/apple-touch-icon.png"],
     ["parse-text-to-clipboard", "Mark's Awesome Parsing Tool", "Splits copied text into sections and copies them one at a time.", "https://markplaga.github.io/parse-text-to-clipboard/icons/apple-touch-icon.png"],
     ["Morse_code_flash_detector", "Morse Flash Reader", "Uses your phone camera to catch a flashing light and decode the Morse code.", ""],
-    ["IGAAKSEyeArmor", "IGAAKS — Eye Armor", "Handcrafted brass and steel eyewear.", ""]]},
+    ["IGAAKSEyeArmor", "IGAAKS — Eye Armor", "Handcrafted brass and steel eyewear.", ""],
+    ["HeadBridge", "HeadBridge", "AirPods head tracking for any web page, streamed from a tiny Mac menu bar app.", ""],
+    ["Gemini-toReplaceToSpicy", "Prompt to Batch", "Turns a request into a batch of images with Gemma, Word Pairs and Spicy Krea2.", ""],
+    ["MarkHelper", "Sunup", "Mark's support bot: one clear Real-World Move a day and an Idea Garden for everything else.", "https://markplaga.github.io/MarkHelper/icons/icon-180.png"]]},
   {id:"gh-page", title:"This Page", emoji:"🔗", color:"#7a6f62", items:[
     ["Mark-Plaga-Github-Websites", "The Workshop", "This page — every Hugging Face Space, GitHub Pages and Netlify site in one place.", "https://markplaga.github.io/Mark-Plaga-Github-Websites/icons/apple-touch-icon.png"]]}
 ];
@@ -286,8 +298,8 @@ $("q").addEventListener("input",e=>{
 </script>
 <script>
 // PWA-UPDATE-SYSTEM v2: auto-update, version banner, Check for updates. Do not remove this line.
-const APP_RELEASE='1.2.1-20261129-1';
-const APP_VERSION='1.2.1';
+const APP_RELEASE='1.3.0-20261214-1';
+const APP_VERSION='1.3.0';
 (function(){
   var LATER_KEY = 'mark-plaga-github-websites-update-later-v2';
   var BC_NAME = 'mark-plaga-github-websites-update-v2';
